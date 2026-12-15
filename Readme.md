@@ -1,5 +1,7 @@
 # ![pyeit](doc/images/logo.png)
 
+[![Buy Spectra: open-source EIT and bioimpedance system](https://img.shields.io/badge/Buy-Spectra%20EIT%20%26%20bioimpedance%20system-2ea44f?style=for-the-badge)](https://mindseyelabs.org/products/spectra-eit-kit)
+
 Thank you for the interest in `pyEIT`!
 
 `pyEIT` is **a python-based, open-source framework of Electrical Impedance Tomography (EIT).**
